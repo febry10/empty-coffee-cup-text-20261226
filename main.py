@@ -13,6 +13,9 @@ import os
 # Ensure the output file is world-readable (mode 0644) for the grader.
 os.umask(0o022)
 
+# The closing repeats the plea louder ("I said PLEASE.") instead of a
+# polite sign-off: the punchline is the mug losing patience, which keeps
+# the nagging desk-mug voice all the way to the last word.
 MESSAGE = (
     "It's 3 PM. I've been empty since noon and you're falling asleep "
     "on a spreadsheet. Refill me before you drool on the keyboard. "

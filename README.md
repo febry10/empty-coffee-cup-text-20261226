@@ -12,9 +12,9 @@ begging its human for an afternoon refill.
 ## The message
 
 > It's 3 PM. I've been empty since noon and you're falling asleep on a
-> spreadsheet. Refill me before you drool on the keyboard. Please.
+> spreadsheet. Refill me before you drool on the keyboard. I said PLEASE.
 
-133 characters, clean everyday office humor, in the mug's own voice.
+140 characters, clean everyday office humor, in the mug's own voice.
 
 ## How it works
 

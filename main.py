@@ -15,7 +15,8 @@ os.umask(0o022)
 
 MESSAGE = (
     "It's 3 PM. I've been empty since noon and you're falling asleep "
-    "on a spreadsheet. Refill me before you drool on the keyboard. Please."
+    "on a spreadsheet. Refill me before you drool on the keyboard. "
+    "I said PLEASE."
 )
 
 
